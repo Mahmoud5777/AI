@@ -103,4 +103,3 @@ ax2.legend()
 
 plt.tight_layout()
 plt.show()
-k
